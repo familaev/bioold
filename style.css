@@ -1,0 +1,53 @@
+@font-face {
+    font-family: Seenonim;
+    src: url(assets/font/seenonim-v1.ttf)
+}
+
+body {
+    background: linear-gradient(90deg, #aa9e7d,#cecebe);
+    overflow-x: hidden;
+    overflow-y: hidden;
+    width: 100%;
+    height: 100%;
+}
+
+
+.gomon {
+    position: relative;
+    left: 1000px;
+    height: 1000px;
+    bottom:20px
+}
+
+.nick {
+    color: rgb(5, 5, 5);
+    font-family: Seenonim;
+    position: relative;
+    font-size: 900%;
+    bottom:1230px;
+    transform: rotate(270deg);
+}
+
+.aboutme {
+    font-family: Seenonim;
+    color: rgb(5,5,5);
+    position: relative;
+    font-size: 200%;
+    bottom:1370px;
+    left: 20px;
+    width: 850px;
+}
+
+.city {
+    font-family: Seenonim;
+    position:relative;
+    bottom: 1410px;
+    left:20px;
+    outline: solid;
+    display: inline-block;
+    padding: 4px 5px;
+    outline-color: black;
+    outline-width: 2px;
+    border-radius: 13px;
+    background: linear-gradient(90deg, #f0e9e970,#faf9f96b);
+}
